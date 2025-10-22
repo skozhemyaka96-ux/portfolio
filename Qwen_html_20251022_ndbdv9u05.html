@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Наши услуги</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f9f9f9;
+    }
+
+    .portfolio-section {
+      padding: 60px 20px;
+      background-color: #fff;
+    }
+
+    .portfolio-section h2 {
+      text-align: center;
+      font-size: 32px;
+      margin-bottom: 30px;
+      color: #333;
+    }
+
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 24px;
+      max-width: 1200px;
+      margin: 0 auto 40px;
+    }
+
+    .portfolio-item {
+      background: #fff;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .portfolio-item:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+
+    .portfolio-item img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .portfolio-item-content {
+      padding: 16px;
+    }
+
+    .portfolio-item h3 {
+      margin: 0 0 8px;
+      font-size: 18px;
+      color: #222;
+    }
+
+    .portfolio-item p {
+      margin: 0;
+      font-size: 14px;
+      color: #666;
+    }
+
+    .show-all-link {
+      display: block;
+      width: fit-content;
+      margin: 0 auto;
+      padding: 12px 32px;
+      background-color: #007bff;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      font-size: 16px;
+      text-align: center;
+      transition: background-color 0.3s;
+    }
+
+    .show-all-link:hover {
+      background-color: #0056b3;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <section class="portfolio-section">
+    <h2>Наши выполненные работы</h2>
+    <div class="portfolio-grid">
+      <!-- Пример 1 -->
+      <div class="portfolio-item">
+        <img src="https://aris66.ru/wp-content/uploads/2025/09/img-20250605-wa0090-768x1024.jpg" alt="Пример выполненной работы 1">
+        <div class="portfolio-item-content">
+          <h3>Ремонт подъездов в Екатеринбурге ул. Заводская 2 подъезд 3, окончание работ</h3>
+          <p>Ремонт подъезда промышленными альпинистами. Заводская 2 подъезд 3.</p>
+        </div>
+      </div>
+
+      <!-- Пример 2 -->
+      <div class="portfolio-item">
+        <img src="https://aris66.ru/wp-content/uploads/2025/09/izobrazhenie-whatsapp-2025-07-23-v-11.08.04_aaeb14d3-450x600.jpg" alt="Пример выполненной работы 2">
+        <div class="portfolio-item-content">
+          <h3>Антикоррозионная защита резервуаров Лукойл</h3>
+          <p>Антикоррозионная защита резервуаров Лукойл </p>
+        </div>
+      </div>
+
+      <!-- Пример 3 -->
+      <div class="portfolio-item">
+        <img src="https://aris66.ru/wp-content/uploads/2025/09/izobrazhenie-whatsapp-2025-06-20-v-16.18.11_b7d10a69-768x1024.jpg" alt="Пример выполненной работы 3">
+        <div class="portfolio-item-content">
+          <h3>Обжиг кровли холодильника (цех на заводе СЛК Цемент)</h3>
+          <p>Обжиг кровли холодильника (цех на заводе СЛК Цемент)</p>
+        </div>
+      </div>
+
+      <!-- Пример 4 -->
+      <div class="portfolio-item">
+        <img src="https://aris66.ru/wp-content/uploads/2025/09/izobrazhenie-whatsapp-2025-03-31-v-17.50.48_56f4cc90-768x1024.jpg" alt="Пример выполненной работы 4">
+        <div class="portfolio-item-content">
+          <h3>Ханты: Фасад лицей (Лицей ИТ, Ханты-Мансийск)</h3>
+          <p>Ханты: фасадные работы в лицее (Лицей ИТ, Ханты-Мансийск)</p>
+        </div>
+      </div>
+    </div>
+  </section>
+ <!-- Кнопка-ссылка на отдельную страницу портфолио -->
+    <a href="https://aris66.ru/portfolio/" class="show-all-link">Показать все</a>
+  </section>
+
+</body>
+</html>
